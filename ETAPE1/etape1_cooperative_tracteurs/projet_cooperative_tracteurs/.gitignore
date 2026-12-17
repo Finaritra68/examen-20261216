@@ -1,0 +1,9 @@
+# Base SQLite générée localement
+/database/*.db
+/database/*.sqlite
+/database/*.sqlite3
+
+# Dépendances et fichiers temporaires
+/vendor/
+/.DS_Store
+*.log
